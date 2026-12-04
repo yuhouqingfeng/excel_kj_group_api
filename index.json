@@ -1,0 +1,402 @@
+{
+  "updated_at": "2026-12-04T12:13:09.554906+00:00",
+  "source": "D:\\HIDC-ALL\\源文件",
+  "datasets": [
+    {
+      "source": "节点组亏损系数列表10-21.xlsx",
+      "json": "data/1121c47d339f33b3.json",
+      "records": 32,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "2cbdadc10ba8eac3a869568a56b7d2a4dc1892086fcc8ddc1375281fcc3dd6d6",
+      "source_modified_at": "2026-11-03T10:53:37.101076+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表10-22.xlsx",
+      "json": "data/5bc4b2ab46dfe291.json",
+      "records": 32,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "410a0514b47b658c79cc53372385ef523578f5233823402094d35d802abd72ff",
+      "source_modified_at": "2026-11-03T10:54:15.238696+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表10-23.xlsx",
+      "json": "data/e9da03a017d249df.json",
+      "records": 32,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "db8d42aa3528439740e359fa95e0bd160be2d1e74aabdfb0788ae11107199522",
+      "source_modified_at": "2026-11-03T10:54:27.586648+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表10-24.xlsx",
+      "json": "data/fcdaaa3104b86dd9.json",
+      "records": 32,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "af2b021603cb76a9c286a9a1898e625738055ea25dcefd3bf10169848c83c161",
+      "source_modified_at": "2026-11-03T10:54:41.849671+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表10-25.xlsx",
+      "json": "data/d921275037b7a6bf.json",
+      "records": 32,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "9a5e91e7448636bee3f97ddc40a98c428749dcf1a9777df02a32766c0723041b",
+      "source_modified_at": "2026-11-03T10:54:53.850503+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表10-26.xlsx",
+      "json": "data/6ab4a23524082de6.json",
+      "records": 33,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "c56419e4cd564f7618b9342323a528d43a7259781c8a4f2fce723177436fbc74",
+      "source_modified_at": "2026-11-03T10:55:05.036206+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表10-27.xlsx",
+      "json": "data/983e88f14f792217.json",
+      "records": 34,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "c805acb3b8963240a2b69af5839ebd999d376e3e7be966b6fcc2edc9f964ece5",
+      "source_modified_at": "2026-11-03T10:55:26.414733+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表10-28.xlsx",
+      "json": "data/90e72ada6369e3f7.json",
+      "records": 33,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "5e932c0df312fc6bb9887c453bb71b199c411a9a0f85e4b326dbebe74efe13a2",
+      "source_modified_at": "2026-10-29T02:27:25.871639+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表10-29.xlsx",
+      "json": "data/97154908b05d77b0.json",
+      "records": 34,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "c239134489d440283024f6e858235cf23d20e1d1ab0873e03047b5a08dcbc1ab",
+      "source_modified_at": "2026-10-30T02:35:09.649149+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表10-30.xlsx",
+      "json": "data/bb462b0e5fbe0e1b.json",
+      "records": 36,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "efd58aa3bf00b3bea2044f96a60008718513ca1268cc496a022838f209e3e422",
+      "source_modified_at": "2026-10-31T02:33:42.774590+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表10-31.xlsx",
+      "json": "data/b465284e33f631c3.json",
+      "records": 24,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "76869035c35e3809d48926d3f05591fc28d3418240bf9dd3167c81ca615bd7e8",
+      "source_modified_at": "2026-11-01T02:29:10.008458+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-01.xlsx",
+      "json": "data/cf86d2fcffed74d8.json",
+      "records": 29,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "1c2864932fac1076c9d4aa37de97abd98ebf17cbca4a8c19f1a6411d94449b71",
+      "source_modified_at": "2026-11-02T02:36:29.455416+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-02.xlsx",
+      "json": "data/6be7f18501e41f03.json",
+      "records": 30,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "713a72c8a90065c44eca6b07224b75c50c01d4571f325534fa64e1ab29835ec3",
+      "source_modified_at": "2026-11-03T09:07:05.794662+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-03.xlsx",
+      "json": "data/dd932ac44b21a53a.json",
+      "records": 32,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "54fb4408bb665bc4fbe1b0b48f23b10bce96e96eb459a5c60c5078b6f5ad7354",
+      "source_modified_at": "2026-11-04T02:40:05.510474+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-04.xlsx",
+      "json": "data/1e6b3c432a6269ff.json",
+      "records": 34,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "90b9f30a4ba1d3ec2d51177dd294afa4df9db24f9de0aeee8c7de08cea009c16",
+      "source_modified_at": "2026-11-05T02:35:43.943292+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-05.xlsx",
+      "json": "data/d0c27384a495e31f.json",
+      "records": 36,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "c655ae99bc44179d7a94dc7622013b7b26765f0157a2e33144f3a9cec4962a12",
+      "source_modified_at": "2026-11-06T02:34:19.979546+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-06.xlsx",
+      "json": "data/8f961bf5f78c8572.json",
+      "records": 36,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "e8c5289716816c7f36f0d232a58eade6f23c569a21f12354f010ae21bffa9617",
+      "source_modified_at": "2026-11-07T02:31:37.130323+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-07.xlsx",
+      "json": "data/6e40b8c8e01191f8.json",
+      "records": 38,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "be279ba6d2b342370b3932ae1c342c20686b858ada0d0ea3817e029d2813b8ab",
+      "source_modified_at": "2026-11-08T02:33:31.846194+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-08.xlsx",
+      "json": "data/7bbb55a3537f71be.json",
+      "records": 38,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "eb83e102734a75f9f23924c5bbb02ae5be9e4c0788ec50a26587393d1b0f28a1",
+      "source_modified_at": "2026-11-09T02:31:01.404594+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-09.xlsx",
+      "json": "data/777512411a154efb.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "65b9531378067c94bd9b250be6b314187527830692f5964860485ffd67f0a8a8",
+      "source_modified_at": "2026-11-10T02:26:47.429765+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-10.xlsx",
+      "json": "data/b82931d6f2154e97.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "fece91f77a97d05aebf29d1eff151ed591d89788c5895ceb32338d1207b70fd1",
+      "source_modified_at": "2026-11-11T02:33:56.985418+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-11.xlsx",
+      "json": "data/81acbc9d079bf9d2.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "8122cd849f8ec16a7e90c930dee6c0ee420baac6fe7822f3a38a6dc5c6b15ff9",
+      "source_modified_at": "2026-11-12T02:34:48.838502+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-12.xlsx",
+      "json": "data/83c1fc70b97db576.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "df28fa9bc6d2598886f985c5a533b395864f78bb397aa856e56292f70337a0a2",
+      "source_modified_at": "2026-11-13T02:34:38.515656+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-13.xlsx",
+      "json": "data/5f143ef318ae066b.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "71670cb148d7b37f9d9a5bae408fc0f8804e3484698127da0eb382f9efb85663",
+      "source_modified_at": "2026-11-14T02:27:31.993713+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-14.xlsx",
+      "json": "data/98b9869e6bfebf71.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "21be4a2d9c3311754624c059ba4e7c6bba637c5dd329c7e70b1f2a325a25fec7",
+      "source_modified_at": "2026-11-15T02:28:51.371372+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-15.xlsx",
+      "json": "data/8e5f543af31c7359.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "e73b9bb74728283f077e4e38c27ae567d2d672e77a1ab6abd9ee897b43282b73",
+      "source_modified_at": "2026-11-16T02:28:39.497782+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-16.xlsx",
+      "json": "data/364774c35e28183d.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "d3810958152b557df1ca4a90c80057003c68a96166a7ba4cd2246134330f3358",
+      "source_modified_at": "2026-11-17T06:14:12.358030+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-17.xlsx",
+      "json": "data/d3ea7e5ee1075a99.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "d10f402d7fabf465f2582cf8f3aa104bf13f590ba7db44d6602a6130f51d3362",
+      "source_modified_at": "2026-11-18T02:31:50.678808+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-18.xlsx",
+      "json": "data/2264b4231ecd3975.json",
+      "records": 26,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "ae7a8501914c50b235c0b7e1c66d92df391b4e22d3b805b9498b430fc37800f3",
+      "source_modified_at": "2026-11-19T02:33:39.890395+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-19.xlsx",
+      "json": "data/8ed1694fcdfd846e.json",
+      "records": 40,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "42023e29c5146041cb5b17b9a4767a69a4283f7640e3bbd58172d61064d9cb04",
+      "source_modified_at": "2026-11-20T02:37:58.611186+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-20.xlsx",
+      "json": "data/18fe3971dddacc47.json",
+      "records": 41,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "b569a9fae74e6602689452f87e4ce2dedf84cf7dad8e4079e719ce4f0f5c1ee2",
+      "source_modified_at": "2026-11-23T02:04:20.799914+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-21.xlsx",
+      "json": "data/ee9aa691259c58b2.json",
+      "records": 41,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "6b48b2ee15a3006ff74cc321417072fc93e198c163c62fa37affdd91716eb4ef",
+      "source_modified_at": "2026-11-22T02:35:51.761997+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-22.xlsx",
+      "json": "data/e1ad2e446fae9b4c.json",
+      "records": 41,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "a6a26e955962c1fe0677824ebed00ae3622bb21b9b9866bf53ab170eb5a22d70",
+      "source_modified_at": "2026-11-23T02:40:00.253733+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-23.xlsx",
+      "json": "data/98544aec24692f3f.json",
+      "records": 43,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "a77ab78187067ada33a41fcdd2c5a1ee7d3676db5fef82a4d30cdbef52be468e",
+      "source_modified_at": "2026-11-24T02:31:19.650759+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-24.xlsx",
+      "json": "data/4c0a669c8bef488c.json",
+      "records": 44,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "45635f66ee7a0225c52786a6f758daaec1606007d7a6d3c5e93bbdfba7daec02",
+      "source_modified_at": "2026-11-25T02:34:17.251288+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-25.xlsx",
+      "json": "data/704e2bae2251d6fc.json",
+      "records": 44,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "16442cbb36e7fc95550638f498589a7ee9208264870ea8fd3e36620167df0f40",
+      "source_modified_at": "2026-11-26T02:31:12.064914+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-26.xlsx",
+      "json": "data/43cfc550d8dbec39.json",
+      "records": 44,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "6ee3677c30198237c20502a06f81ef325f6146ac1b2fa52b723c028c75903949",
+      "source_modified_at": "2026-11-27T03:46:36.725629+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-27.xlsx",
+      "json": "data/c8a327a50151a3ea.json",
+      "records": 43,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "918ec1592336eada06214b50770172ba553255eda9bb6160589c32c3755ddb7f",
+      "source_modified_at": "2026-11-30T02:10:34.136996+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-28.xlsx",
+      "json": "data/05659e60d4ecd15b.json",
+      "records": 43,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "8f1f4cb7cb1eb925ba5ced42f43833dbecf6536a80b65b5984ad30c716779bc6",
+      "source_modified_at": "2026-11-30T02:10:50.394125+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-29.xlsx",
+      "json": "data/b8d923041b09ebfc.json",
+      "records": 43,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "5555ca0fa0f64a835de141607df3e4c985a6581b8f2bb876dc3894fdc196a467",
+      "source_modified_at": "2026-11-30T02:32:02.581235+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表11-30.xlsx",
+      "json": "data/4f480e6d888960d5.json",
+      "records": 43,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "ba3104120c9169a81494dc25e1ecc7e53d26f3d0f84e2cc127e5d5f32abdb4da",
+      "source_modified_at": "2026-12-01T02:36:45.818918+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表12-01.xlsx",
+      "json": "data/0fae37b6d3910900.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "ff544ce91c17e268d09ea84ab9c65c128ac7c64c39f844f5cdd389da77257ed6",
+      "source_modified_at": "2026-12-02T03:11:28.315822+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表12-02.xlsx",
+      "json": "data/24d09c5e59581397.json",
+      "records": 39,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "4a9ba368edce85599a166617a2a9fe6575a37766654fc4281a1a37c2f1c3f94e",
+      "source_modified_at": "2026-12-03T02:36:42.936410+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表12-03.xlsx",
+      "json": "data/2c25504ba5944653.json",
+      "records": 41,
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "header_row": 2,
+      "sha256": "fd49361b4e383d33a8ed30222b1e79a6c36ea396f94ac5ecf9dd4faba6b2c17c",
+      "source_modified_at": "2026-12-04T02:38:09.467900+00:00"
+    }
+  ]
+}

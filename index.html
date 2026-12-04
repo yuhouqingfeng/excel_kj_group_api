@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Excel Public API</title>
+  <h1>Excel 数据接口</h1>
+  <p>数据集清单：<a href="index.json">index.json</a></p>
+  <ul id="datasets"><li>正在读取...</li></ul>
+  <script>
+    fetch("index.json")
+      .then(response => response.json())
+      .then(index => {
+        document.querySelector("#datasets").innerHTML = index.datasets
+          .map(item => `<li><a href="${item.json}">${item.source}</a> (${item.records} 条)</li>`)
+          .join("");
+      });
+  </script>
+</html>
