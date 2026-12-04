@@ -11,7 +11,7 @@
       .then(response => response.json())
       .then(index => {
         document.querySelector("#datasets").innerHTML = index.datasets
-          .map(item => `<li><a href="${item.json}">${item.source}</a> (${item.records} 条)</li>`)
+          .map(item => `<li><a href="${item.json}">${item.source} / ${item.sheet}</a> (${item.records} 条)</li>`)
           .join("");
       });
   </script>
