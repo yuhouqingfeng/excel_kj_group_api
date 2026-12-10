@@ -3,24 +3,6 @@
   "source": "D:\\HIDC-ALL\\源文件",
   "datasets": [
     {
-      "source": "节点组亏损系数列表12-03.xlsx",
-      "sheet": "【H-亏损系数透传】机房运营明细",
-      "json": "data/fa3700b87a52e2e4.json",
-      "records": 41,
-      "header_row": 2,
-      "sha256": "fd49361b4e383d33a8ed30222b1e79a6c36ea396f94ac5ecf9dd4faba6b2c17c",
-      "source_modified_at": "2026-12-04T02:38:09.467900+00:00"
-    },
-    {
-      "source": "节点组亏损系数列表12-03.xlsx",
-      "sheet": "【H-亏损系数透传】单机明细",
-      "json": "data/7f8e661a0c86be8e.json",
-      "records": 1044,
-      "header_row": 2,
-      "sha256": "fd49361b4e383d33a8ed30222b1e79a6c36ea396f94ac5ecf9dd4faba6b2c17c",
-      "source_modified_at": "2026-12-04T02:38:09.467900+00:00"
-    },
-    {
       "source": "节点组亏损系数列表2026-12-04.xlsx",
       "sheet": "【H-亏损系数透传】机房运营明细",
       "json": "data/9db1a29e5704afa5.json",
