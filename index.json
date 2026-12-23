@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:18:50.852165+00:00",
+  "updated_at": "2026-12-23T02:30:03.448884+00:00",
   "source": "D:\\HIDC-ALL\\源文件",
   "datasets": [
     {
@@ -325,6 +325,24 @@
       "header_row": 2,
       "sha256": "b89c10ae6fd18caf4afcac406c75c081513f85c27345edd5fbf9b824b4038b4c",
       "source_modified_at": "2026-12-22T03:07:21.576216+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表2026-12-22.xlsx",
+      "sheet": "【H-亏损系数透传】机房运营明细",
+      "json": "data/04adda69b0949395.json",
+      "records": 50,
+      "header_row": 2,
+      "sha256": "0446ceb620a7c23d077500fb1656dcd7aef3b612a8a6965cbf84fa538bf9a704",
+      "source_modified_at": "2026-12-23T02:25:40.738892+00:00"
+    },
+    {
+      "source": "节点组亏损系数列表2026-12-22.xlsx",
+      "sheet": "【H-亏损系数透传】单机明细",
+      "json": "data/6c09d4273f61b74f.json",
+      "records": 1364,
+      "header_row": 2,
+      "sha256": "0446ceb620a7c23d077500fb1656dcd7aef3b612a8a6965cbf84fa538bf9a704",
+      "source_modified_at": "2026-12-23T02:25:40.738892+00:00"
     },
     {
       "source": "节点组盈亏系数列表2026-10-21.xlsx",
